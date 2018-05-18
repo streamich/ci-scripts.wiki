@@ -7,3 +7,4 @@ Advantages of using `ci-scripts`:
 - Unit tested.
 - Good defaults, but everything is configurable.
 - Run scripts in *Dry-run* mode, to see what they would do, without actually executing
+- Normalized variables across CI environments.
